@@ -22,13 +22,13 @@ USERS : FACTORY
 |12|How should the boxes be moved?|Via conveyer belt|F|
 |13|How do you want the system interface to  be?|User-friendly|O|
 
-**BASIC SURVEYING:**
+BASIC SURVEYING:
 1.User-interface  : user friendly  
 2.Cost :Should be built within 4500/-
 3.Weight of the machine : Within 3Kg
  
 
-**OBJECTIVES:**
+OBJECTIVES:
 
 1.The device should sort the containers on the basis of their height.
 
@@ -38,10 +38,10 @@ USERS : FACTORY
 
 4.Machine should be fixed.
 
-**Problem Definition:**
+PROBLEM DEFINATION:
 Design a semi-automatic item-sorting machine,which sorts the containers on the basis of their height.The machine should be fixed and user-friendly.
 
-**CONSTRAINTS: **
+CONSTRAINTS:
 
 1)Cost of the machine should not exceed Rs.4500.
 
@@ -55,15 +55,15 @@ Design a semi-automatic item-sorting machine,which sorts the containers on the b
  
 6)The height of the boxes must be between 5cm-15cm.
 
-**PROBLEM DEFINITION:**
+PROBLEM DEFINITION:
 Design a semi automatic item sorting machine,which sorts the containers based on their height.The machine should be fixed and user friendly.The machine should not cost more than 4500/-.The machine should be able to separate minimum 5-7 blocks per minute.The height of the boxes must be between 5cm-15cm.The size of the machine should be 3ft x 1ft.It should be electricity operated.The maximum weight of the machine should be within 3kg.
 
-**Functions:**
+FUNCTION:
 1)The boxes should be moved via conveyor belt. 
 2)The boxes should be placed in separate containers after sorting.
 3)it should indicate whether the machine is on or off.
 4)it should also indicate after finishing the process.  
 
-**Problem definition:**
+PROBLEM DEFINITION:
 Design a semi automatic item sorting machine,which sorts the containers based on their height.The machine should be fixed and user friendly.The machine should not cost more than 4500/-.The machine should be able to separate minimum 5-7 blocks per minute.
 The height of the boxes must be between 5cm-15cm.The size of the machine should be 3ft x 1ft.It should be electricity operated.The maximum weight of the machine should be within 3kg.The boxes should move via conveyor belt and should be placed in separate containers after sorting. There should be an indication whether the machine is on or off and the machine should also indicate after finishing the process.
