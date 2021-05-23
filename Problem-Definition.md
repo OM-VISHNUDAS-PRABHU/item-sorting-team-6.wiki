@@ -16,7 +16,7 @@
 
  
 |SI.NO|Questions|Answers|O.F.C|
-|--------|-------------|------------|--------|
+|-----|---------|-------|-----|
 |01| What do you want your system to perform?|It should sort the box on the basis of height|O|
 |02|What is the height of the box that has to be sorted?|It is between 5cm-15cm|C|
 |03|What should be the size of the sorting machine?|3ft X1ft|C|
