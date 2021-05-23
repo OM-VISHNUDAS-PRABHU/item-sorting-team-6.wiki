@@ -4,7 +4,7 @@
 ## TEAM INFORMATION
 |SI.NO  |NAME|USN|ROLL.NO|
 |-----  |----|---|-------|
-|1|VIVEK|   |    | 
-|1|VIVEK|   |    | 
-|1|VIVEK|   |    | 
-|1|OM VISHNUDAS PRABHU|01FE20BCS157   |    | 
+|1|VIVEK GAONKAR|01FE20BEC148   |1341    | 
+|1|AKHIL SHANBAGH|   |    | 
+|1|RASHMI NAIK|   |    | 
+|1|OM VISHNUDAS PRABHU|01FE20BCS157   |1303    | 
