@@ -1,1 +1,4 @@
-d
+
+In this modern era, every industry tries to automate its manufacturing process. The main objective is to reduce human efforts. The countries that have higher manufacturing rates are known to be developed whereas those with little manufacturing are considered underdeveloped. Nowadays competition is very high, the industries have started to automate their manufacturing process, but on the other hand, the small scale industries or the startups can’t afford these costly machine’s, And they have go for manual sorting which delay their production process.
+
+In this project, we have developed a Low-Cost Automation System for sorting lightweight objects on the basis of height variation. The project mainly focuses on sorting 3 different height objects using sensors and DC  motors interfaced with an Arduino board.
