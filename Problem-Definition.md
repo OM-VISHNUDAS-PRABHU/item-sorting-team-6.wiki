@@ -3,7 +3,9 @@ NEED STATEMENT
 An industry in Hubballi is looking for a sorting machine that sorts the items based on shape,size,and material type.
 
 
+
 PROBLEM DEFINITION
+
 
 NEED STATEMENT :"ITEM SORTING MACHINE"
 
@@ -12,10 +14,13 @@ DESIGNERS : VIVEK,RASHMI,AKHIL,OM
 CLIENT : SHIVAPRASAD
 
 USERS : FACTORY
+
+
  
 |SI.NO|Questions|Answers|O.F.C|
 |--------|-------------|------------|--------|
 |1| What do you want your system to perform?|It should sort the box on the basis of height|O|
+
 |2|What is the height of the box that has to be sorted?|It is between 5cm-15cm|C|
 
 |03|What should be the size of the sorting machine?|3ft X1ft|C|
@@ -40,6 +45,7 @@ USERS : FACTORY
 
 |13|How do you want the system interface to  be?|User-friendly|O|
 
+
 BASIC SURVEYING
 
 1.User-interface : User friendly  
@@ -59,9 +65,11 @@ OBJECTIVES
 
 4.Machine should be fixed.
 
+
 PROBLEM DEFINATION
 
 Design a semi-automatic item-sorting machine,which sorts the containers on the basis of their height.The machine should be fixed and user-friendly.
+
 
 CONSTRAINTS
 
@@ -77,9 +85,11 @@ CONSTRAINTS
  
 6)The height of the boxes must be between 5cm-15cm.
 
+
 PROBLEM DEFINITION
 
 Design a semi automatic item sorting machine,which sorts the containers based on their height.The machine should be fixed and user friendly.The machine should not cost more than 4500/-.The machine should be able to separate minimum 5-7 blocks per minute.The height of the boxes must be between 5cm-15cm.The size of the machine should be 3ft x 1ft.It should be electricity operated.The maximum weight of the machine should be within 3kg.
+
 
 FUNCTION
 
@@ -90,6 +100,7 @@ FUNCTION
 3)it should indicate whether the machine is on or off.
 
 4)it should also indicate after finishing the process.  
+
 
 PROBLEM DEFINITION
 
