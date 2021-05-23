@@ -15,21 +15,21 @@
 
 
  
-|SI.NO|Questions|Answers|O.F.C|
-|-----|---------|-------|-----|
-|01| What do you want your system to perform?|It should sort the box on the basis of height|O|
-|02|What is the height of the box that has to be sorted?|It is between 5cm-15cm|C|
-|03|What should be the size of the sorting machine?|3ft X1ft|C|
-|04|What should be the weight of the sorting machine?|Less than 3kg|C|
-|05|Machine should be portable or fixed?|It should be fixed|O|
-|06|Machine should be automatic or semi-automatic? |Semi-automatic |O|
-|07|What extra features do you need?|Boxes should be placed in a separate container after sorting, an indication whether machine is on or off, an indication that the process is finished| F |
-|08|What is the maximum weight of the box?| Less than 800g |C |
-|09|How many boxes should it sort in a minute? | 5-7 boxes |C |
-|10|What should be the cost of the machine?|4500/-|C|
-|11|Will it be battery operated or electricity operated?|Electricity|C|
-|12|How should the boxes should be moved?|Via conveyer belt|F|
-|13|How do you want the system interface to be?|User-friendly|O|
+|SI.NO|Questions|Answers|Objective, Function or Constraint|
+|-----|---------|-------|---------------------------------|
+|01| What do you want your system to perform?|It should sort the box on the basis of height| Objective |
+|02|What is the height of the box that has to be sorted?|It is between 5cm-15cm| Constraint |
+|03|What should be the size of the sorting machine?|3ft X1ft| Constraint |
+|04|What should be the weight of the sorting machine?|Less than 3kg| Constraint |
+|05|Machine should be portable or fixed?|It should be fixed|Objective|
+|06|Machine should be automatic or semi-automatic? |Semi-automatic | Objective |
+|07|What extra features do you need?|Boxes should be placed in a separate container after sorting, an indication whether machine is on or off, an indication that the process is finished| Function |
+|08|What is the maximum weight of the box?| Less than 800g |Constraint |
+|09|How many boxes should it sort in a minute? | 5-7 boxes |Constraint |
+|10|What should be the cost of the machine?|4500/-|Constraint|
+|11|Will it be battery operated or electricity operated?|Electricity| Constraint |
+|12|How should the boxes should be moved?|Via conveyer belt| Function |
+|13|How do you want the system interface to be?|User-friendly| Objective |
 
 
 ## BASIC SURVEYING
