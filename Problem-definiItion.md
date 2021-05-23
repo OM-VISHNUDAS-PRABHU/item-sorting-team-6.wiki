@@ -11,20 +11,32 @@ USERS : FACTORY
 |2|What is the height of the box that has to be sorted?|It is between 5cm-15cm|C|
 
 |03|What should be the size of the sorting machine?|3ft X1ft|C|
+
 |04|What should be the weight of the sorting machine?|Less than 3kg|C|
+
 |05|Machine should be portable or fixed?|It should be fixed|O|
+
 |06|Machine should be automatic or semi-automatic? |Semi-automatic |O|
+
 |07|What extra features do you need?|boxes  should be placed in the separate  container after sorting ,indication of machine is on or off,indication that process is finished| F |
+
 |08|What is the maximum weight of the box?|Less than 800g |C |
+
 |09|How many boxes should it sort in a minute? | 5-7 boxes |C |
+
 |10|What should be the cost of the machine?|4500/-|C|
+
 |11|Will it be battery operated or electricity operated?|Electricity|C|
+
 |12|How should the boxes be moved?|Via conveyer belt|F|
+
 |13|How do you want the system interface to  be?|User-friendly|O|
 
 BASIC SURVEYING:
-1.User-interface  : user friendly  
+1.User-interface  👍 User friendly  
+
 2.Cost :Should be built within 4500/-
+
 3.Weight of the machine : Within 3Kg
  
 
@@ -60,8 +72,11 @@ Design a semi automatic item sorting machine,which sorts the containers based on
 
 FUNCTION:
 1)The boxes should be moved via conveyor belt. 
+
 2)The boxes should be placed in separate containers after sorting.
+
 3)it should indicate whether the machine is on or off.
+
 4)it should also indicate after finishing the process.  
 
 PROBLEM DEFINITION:
