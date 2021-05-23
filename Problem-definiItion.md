@@ -33,7 +33,7 @@ USERS : FACTORY
 |13|How do you want the system interface to  be?|User-friendly|O|
 
 BASIC SURVEYING:
-1.User-interface  👍 User friendly  
+1.User-interface : User friendly  
 
 2.Cost :Should be built within 4500/-
 
