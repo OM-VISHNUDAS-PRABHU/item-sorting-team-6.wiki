@@ -31,7 +31,7 @@ USERS : FACTORY
 
 |06|Machine should be automatic or semi-automatic? |Semi-automatic |O|
 
-|07|What extra features do you need?|boxes  should be placed in the separate  container after sorting ,indication of machine is on or off,indication that process is finished| F |
+|07|What extra features do you need?|Boxes  should be placed in the separate  container after sorting ,indication of machine is on or off,indication that process is finished| F |
 
 |08|What is the maximum weight of the box?|Less than 800g |C |
 
