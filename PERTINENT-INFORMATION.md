@@ -32,6 +32,7 @@ FOR MORE: https://www.sciencebuddies.org/stem-activities/gravitypowered-sorting-
 ### OPTICAL SORTING
 Optical sorting is an automated process of sorting solid products using lasers and cameras.
 Depending on the types of sensors used and the software-driven intelligence of the image processing system, optical sorters can recognize objects' color, size, shape, structural properties, and chemical composition.
+
 ![OPTICAL SENSING](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/SortingGreenBeans.jpg/440px-SortingGreenBeans.jpg)
 
 FIG.2
