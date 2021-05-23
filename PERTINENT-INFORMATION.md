@@ -39,7 +39,7 @@ FIG.2
 FOR MORE: https://en.wikipedia.org/wiki/Optical_sorting
 
 
-### SENSOR BASED SORTING SYSTEMS
+### SENSOR-BASED SORTING SYSTEMS
 These are the systems that use the IR sensor to sense the obstacle. The drawback of the system is that it only senses the object it cannot calculate the weight of the object. So it is not having the provision of sorting cartons as per required weight.
 
 REFER: https://www.irjet.net/archives/V3/i7/IRJET-V3I718.pdf
@@ -149,18 +149,26 @@ Because the solderless breadboard does not require soldering, it is reusable. Th
 ## EXISTING SOLUTIONS
 ### PLC BASED SYSTEM
 
+![plc system](https://github.com/OM-VISHNUDAS-PRABHU/item-sorting-team-6/blob/main/PERTINENTINFORMATION/Capture%20plc.PNG)
+
+fig 9
+
+FOR MORE:  https://youtu.be/eJNvJc56SKA
 
 
+ALOS READ:  https://ieec.neduet.edu.pk/2019/Papers_IEEC_2019/IEEC_2019_06.pdf
+
+### Computer Vision-Based Industrial Robotic Arm for Sorting Objects by Colour and Height.
+
+It is equipped with a robotic arm having 6 degrees of freedom (DOF), by which it picks up and then places objects according to their color and height, to a predetermined place as per the production system requirement. A camera with computer vision software detects various colors and heights
 
 
+REFER 
+
+https://scienpg.com/jea/index.php/jea/article/view/jea.2020.04.002#:~:text=It%20is%20equipped%20with%20a,detects%20various%20colors%20and%20heights.
 
 
-
-
-
-
-
-
+PDF: https://scienpg.com/jea/index.php/jea/article/view/jea.2020.04.002/25
 
 
 
@@ -196,6 +204,10 @@ FIG 7.  https://5.imimg.com/data5/WK/KJ/MY-5859485/arduino-mega-2560-500x500.jpg
 
 FIG 8.  https://images-na.ssl-images-amazon.com/images/I/41Vf3TV1yaL._SX342_.jpg
 
+FIG 9.  https://github.com/OM-VISHNUDAS-PRABHU/item-sorting-team-6/blob/main/PERTINENTINFORMATION/Capture%20plc.PNG
+       
+         https://youtu.be/eJNvJc56SKA
+
 
 SITES:
 
@@ -223,10 +235,12 @@ https://potentiallabs.com/cart/dc-motors-100rpm
 
 https://www.indiamart.com/proddetail/hc-sr04-ultrasonic-sensor-module-19727491430.html
 
-
+https://scienpg.com/jea/index.php/jea/article/view/jea.2020.04.002#:~:text=It%20is%20equipped%20with%20a,detects%20various%20colors%20and%20heights.
 
 
 
 PDF:
 
 https://www.irjet.net/archives/V3/i7/IRJET-V3I718.pdf
+
+https://scienpg.com/jea/index.php/jea/article/view/jea.2020.04.002/25
