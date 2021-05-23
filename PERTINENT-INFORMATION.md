@@ -179,7 +179,10 @@ PDF: https://scienpg.com/jea/index.php/jea/article/view/jea.2020.04.002/25
 
 
 
-IMAGE REFERENCE:
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+**IMAGE REFERENCE:**
 
 FIG 1. https://cdn.sciencebuddies.org/Files/16516/5/SortingMachine.jpg
 
@@ -240,7 +243,7 @@ https://scienpg.com/jea/index.php/jea/article/view/jea.2020.04.002#:~:text=It%20
 
 
 
-PDF:
+Publications:
 
 https://www.irjet.net/archives/V3/i7/IRJET-V3I718.pdf
 
