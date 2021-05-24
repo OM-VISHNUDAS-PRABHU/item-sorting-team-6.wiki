@@ -25,7 +25,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## Establishing Means –Morphological Chart
-|SI.NO|SUBFUNCTIONS|MEAN.1|MEAN.2|MEAN.3|MEAN.3|
+|SI.NO|SUBFUNCTIONS|MEAN.1|MEAN.2|MEAN.3|MEAN.4|
 |-----|------------|------|------|------|------|
 |1|PLACING THE BOX|MANUAL|SERVOMOTOR |PISTON|---|
 ||| <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL9-EbF7dHqkmqV-nBK1uOBur7Z34CAjrBBg&usqp=CAU" alt="alt text" width="100" height="`100"> |    <img src="https://5.imimg.com/data5/QQ/OW/RD/SELLER-11936130/sg90-9g-servo-motor-250x250.jpeg" alt="alt text" width="100" height="`100">|<img src="https://5.imimg.com/data5/JD/KU/GLADMIN-10751915/precihole-nitro-piston-500x500.jpg" alt="alt text" width="100" height="`100">|
