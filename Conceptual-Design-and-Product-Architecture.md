@@ -33,8 +33,8 @@
 |||<img src="https://images.kkeu.de/is/image/BEG/Conveyor_systems/Roller_conveyors/Small_roller_conveyor_aluminium_frame_with_plastic_rollers_pdplarge-mrd--000056286128_PRD_org_all.jpg" alt="alt text" width="100" height="`100">|<img src="https://5.imimg.com/data5/HJ/JM/MY-5766984/belt-conveyor-500x500.jpg" alt="alt text" width="100" height="`100">|<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgkISUQsOkDaG49KcD5jhZx1DNvIBThZF6jJRKIWTv4vDdbmYCjAnIYcwMyQhaZWxnuO8&usqp=CAU" alt="alt text" width="100" height="`100">
 |3|COLLECTION OF THE SORTED BOX|CARDBOARD BOXES|PLASTIC CONTAINER|NET BAGS|----|
 |||<img src="https://5.imimg.com/data5/XJ/JJ/MY-20797814/cardboard-carton-box-500x500.jpg" alt="alt text" width="100" height="`100">|<img src="https://www.famispa.com/wp-content/uploads/2018/10/contenitori-euro-box-light.jpg" alt="alt text" width="100" height="`100">|<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_cyL4dWjRYr_9kWW_oaW_5v9dsmkus8Yhlg&usqp=CAU" alt="alt text" width="100" height="`100">
-|4|SENSE THE BOX|IR SENSOR|ULTRASONIC SENSOR|CAPACITATIVE SENSOR|--|
-|||<img src="https://5.imimg.com/data5/WA/GS/MY-5726208/delta-plc-repair-service-500x500.jpg" alt="alt text" width="100" height="`100">|<img src="https://cdn.sparkfun.com//assets/parts/1/3/5/0/8/15569-Ultrasonic_Distance_Sensor_-_HC-SR04-01a.jpg" alt="alt text" width="100" height="`100">|<img src="https://5.imimg.com/data5/AN/VU/MY-11874934/capacitive-sensor-500x500.jpg" alt="alt text" width="100" height="`100">|
+|4|SENSE THE BOX|IR SENSOR|ULTRASONIC SENSOR|CAPACITATIVE SENSOR|PHOTOELECTRIC SENSOR|
+|||<img src="https://5.imimg.com/data5/WA/GS/MY-5726208/delta-plc-repair-service-500x500.jpg" alt="alt text" width="100" height="`100">|<img src="https://cdn.sparkfun.com//assets/parts/1/3/5/0/8/15569-Ultrasonic_Distance_Sensor_-_HC-SR04-01a.jpg" alt="alt text" width="100" height="`100">|<img src="https://5.imimg.com/data5/AN/VU/MY-11874934/capacitive-sensor-500x500.jpg" alt="alt text" width="100" height="`100">|<img src="https://5.imimg.com/data5/NS/BL/MY-2710512/photoelectric-sensors-500x500.jpg" alt="alt text" width="100" height="`100">|
 |5|MOVE THE SORTED BOX|ROBOTIC ARMS|SERVO MOTOR|PISTON|JUCTION CONVEYOR|
 |||<img src="https://levelfivesupplies.com/wp-content/uploads/2020/10/pincherx-150-robot-arm-e1603191634247.jpg" alt="alt text" width="100" height="`100">|     <img src="https://5.imimg.com/data5/QQ/OW/RD/SELLER-11936130/sg90-9g-servo-motor-250x250.jpeg" alt="alt text" width="100" height="`100">|<img src="https://5.imimg.com/data5/JD/KU/GLADMIN-10751915/precihole-nitro-piston-500x500.jpg" alt="alt text" width="100" height="`100">|<img src="https://www.mhi.org/images/industrygroups/solutions-community/solutions-guide/conveyor-sortation08.png" alt="alt text" width="200" height="`150">|
 |6|INDICATION|LED|BUZZER|LCD SCREEN DISPLAY|SPEAKER|
@@ -43,7 +43,7 @@
 
 
 
-
+<img src="https://5.imimg.com/data5/NS/BL/MY-2710512/photoelectric-sensors-500x500.jpg" alt="alt text" width="100" height="`100">|
 
 
 
@@ -87,6 +87,8 @@ PLASTIC BOXES:  https://www.famispa.com/wp-content/uploads/2018/10/contenitori-e
 NET BAGS: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_cyL4dWjRYr_9kWW_oaW_5v9dsmkus8Yhlg&usqp=CAU
 
 IR SENSOR: https://5.imimg.com/data5/WA/GS/MY-5726208/delta-plc-repair-service-500x500.jpg
+
+PHOTOELECTRIC SENSOR: https://5.imimg.com/data5/NS/BL/MY-2710512/photoelectric-sensors-500x500.jpg
 
 ULTRASONIC SENSOR:https://cdn.sparkfun.com//assets/parts/1/3/5/0/8/15569-Ultrasonic_Distance_Sensor_-_HC-SR04-01a.jpg
 
