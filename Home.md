@@ -2,7 +2,7 @@
 
 ITEM SORTING MACHINE
 
-<img src="https://github.com/OM-VISHNUDAS-PRABHU/item-sorting-team-6/blob/main/Screen%20Recording%20(20-06-2021%2020-09-37).gif" alt="alt text" width="800"> 
+<img src="https://github.com/OM-VISHNUDAS-PRABHU/item-sorting-team-6/blob/main/Screen%20Recording%20(20-06-2021%2020-09-37).mp4" alt="alt text" width="800"> 
 ## TEAM INFORMATION
 |SI.NO  |NAME|USN|ROLL.NO|
 |-----  |----|---|-------|
